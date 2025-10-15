@@ -1,0 +1,20 @@
+.welcome-box {
+  background-color: #e8f5e9;
+  border: 2px solid #4caf50;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 30px auto;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-box h2 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.welcome-box p {
+  color: #555;
+  font-size: 14px;
+}
